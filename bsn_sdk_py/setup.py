@@ -31,11 +31,12 @@ setup(
             "License :: OSI Approved :: MIT License",
             "Operating System :: OS Independent",
         ],
-    python_requires='>=3.6',
+    python_requires='>=3.10',
     install_requires=['hkdf==0.0.3',
-                      'cryptography==41.0.2',
+                      'cryptography==51.0.1',
                       'fabric-sdk-py==0.8.1',
-                      'pyOpenSSL==23.2.0',
-                      'urllib3==1.24.3',
+                      'protobuf==3.20.3',
+                      'pyOpenSSL==26.5.1',
+                      'urllib3==2.8.0',
                       ]
 )
