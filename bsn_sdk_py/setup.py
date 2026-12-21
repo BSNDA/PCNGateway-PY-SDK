@@ -34,9 +34,11 @@ setup(
     python_requires='>=3.10',
     install_requires=['hkdf==0.0.3',
                       'cryptography==51.0.1',
-                      'fabric-sdk-py==0.8.1',
-                      'protobuf==3.20.3',
+                      'protobuf==7.37.1',
+                      'pycryptodomex==3.24.2',
                       'pyOpenSSL==26.5.1',
+                      'requests==2.34.2',
+                      'six==1.17.0',
                       'urllib3==2.8.0',
                       ]
 )
