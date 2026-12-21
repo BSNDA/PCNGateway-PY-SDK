@@ -5,7 +5,7 @@ from cryptography.hazmat.backends import default_backend
 from cryptography.hazmat.primitives.serialization import load_pem_private_key, Encoding, PrivateFormat
 from cryptography.x509 import load_pem_x509_certificate, NameOID
 # introduce signature class Ecies in the official package, default instantiation(CURVE_P_256_Size, SHA2)，CURVE_P_256_Size elliptic curvature and sha256 algorithm
-from hfc.util.crypto.crypto import Ecies, ecies, CURVE_P_256_Size, SHA2
+from bsn_sdk_py.common.hfc_crypto import Ecies, ecies, CURVE_P_256_Size, SHA2
 from cryptography import x509
 from cryptography.hazmat.primitives import serialization
 
